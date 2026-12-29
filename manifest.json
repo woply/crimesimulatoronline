@@ -1,8 +1,14 @@
 {
- "build": 26,
+ "build": 27,
  "base": "26",
  "engine": "4.7.2",
  "version": 25,
  "page": "https://github.com/woply/crimesimulatoronline/releases/latest",
- "packs": []
+ "packs": [
+  {
+   "file": "update-27.pck",
+   "size": 5612,
+   "sha256": "64a0f9531e5be56908542556a88cd8b850fe9496909e7c0177142ef05a21deb5"
+  }
+ ]
 }
