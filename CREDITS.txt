@@ -61,6 +61,8 @@ Furniture (assets/models/furniture)
 Motion (data/motions.dat, packed by tools/make_motions.py)
   Universal Animation Library 1 and 2 by Quaternius (quaternius.com) - CC0 1.0. The full editions, taken from a
   public copy at github.com/tilakpatell/tilakverse-assets that carries Quaternius's own CC0 licence file.
+  Walking, jogging and running: motion capture from mocap.cs.cmu.edu (Carnegie Mellon University; free for all uses,
+  created with funding from NSF EIA-0196217), BVH conversion by B. Hahne.
   Rifle idle, walk and run: Mesh2Motion (github.com/Mesh2Motion/mesh2motion-app) - CC0 1.0.
   Reloading, recoil, bolt and pump work: made for this game.
 
@@ -82,6 +84,10 @@ Aircraft
 SOUNDS (assets/audio, cut and mixed by tools/make_sounds.py)
 Gunshots and gun handling: The Free Firearm Sound Library by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney.
   CC0 1.0 (public domain). Copy used: https://github.com/buddingmonkey/FreeFirearmsSFXLibrary
+Footsteps, doors, cars, crashes, weather, birds, hands (tools/make_world_sounds.py): CC0 recordings from OpenGameArt.org by
+  qubodup, Kenney, rubberduck (100 CC0 SFX and others), Fantozzi, isaiah658, artisticdude and others; copies used:
+  https://github.com/zuujis-cc0 (opengameart-sound-effect-*). CC0 1.0.
+Engines, tyres, brakes, horns, wind (tools/make_engine_sounds.py, make_world_sounds.py): made for this game.
 Bullet strikes, dropped magazines: from "Impact Sounds" by Kenney (www.kenney.nl). CC0 1.0.
 Ricochets, bullets passing by: made for this game.
 
@@ -122,53 +128,3 @@ Sky: "Kloofendal 48d Partly Cloudy (Pure Sky)", Poly Haven, CC0. Clapboard: made
 Skins, eyes, brows, lashes and hairstyles: MakeHuman's asset packs, CC0 (see "Clothes" above for where the files came from).
 
 Room materials (CC0): laminate_floor_02, oak_veneer_01, rough_linen by polyhaven.com; Carpet012, Tiles040 by ambientCG.com.
-Real cars in assets/models/vehicles, for closed testing. All CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from Sketchfab.
-
-crownvic.glb    "Ford Crown Victoria 2005" by Velrifea
-challenger.glb  "Dodge Challenger SRT" by Lambo_SC04
-skyline.glb     "Nissan Skyline R34 GT-R" by Lexyc16
-rx7.glb         "Mazda RX-7 FD" by Lexyc16
-ae86.glb        "Toyota Corolla AE86 Trueno" by Lexyc16
-miata.glb       "Mazda MX-5 Miata NA" by Lexyc16
-nsx.glb         "Honda NSX 1990" by Lexyc16
-p930.glb        "Porsche 911 (930) Turbo 1975" by Lexyc16
-prius.glb       "Toyota Prius 2012" by Doz3
-hiace.glb       "Toyota HiAce 2013" by Alvin.Woodly
-m3_e30.glb      "BMW M3 E30" by Martin Trafas (TinoD2)
-gtr.glb         "Nissan GT-R R35" by Black Snow
-sprinter.glb    "Mercedes-Benz Sprinter 2005" by Res1n
-
-The first ten came prepared by the open project TheOpenSpace (https://github.com/shahidfoy/TheOpenSpace), the last three by
-DriftHeist (https://github.com/DoubleA-Digital/DriftHeist).
-Changed here (tools/cars): scaled, turned, wheels separated, second colour on the doors, some interiors replaced by our own,
-hidden parts removed, fewer triangles. The makes and models belong to their manufacturers, who have nothing to do with this
-game. Before a public release these cars have to be cleared or replaced.
-
-Dodges, prepared with the same tools (the wireframe layer of the first two removed):
-charger_2012.glb "Dodge Charger SRT8" by Emmanual Robinson, Jr., CC BY 4.0
-                 https://sketchfab.com/3d-models/dodge-charger-srt8-0a8648db053241ddadda957be376247c
-charger_ppv.glb  "Customized Dodge Charger" by Emmanual Robinson, Jr., CC BY 4.0
-                 https://sketchfab.com/3d-models/customized-dodge-charger-7b74e27e551b43e9ab3fcf3c74b4452b
-charger.glb      "Dodge Charger SRT Hellcat | High Quality" by takeover, CC BY 4.0
-                 https://sketchfab.com/3d-models/dodge-charger-srt-hellcat-high-quality-b222b6cb1d2c485293546b4157f48ecf
-durango.glb      "Dodge Durango SRT 392" by fvrenbld (@890244234), CC BY 4.0
-                 https://sketchfab.com/3d-models/dodge-durango-srt-392-ff66f958267b479ebe8fd0780277bcba
-charger_pd.glb   "DODGE CHARGER SRT (POLICE)" by temich, CC BY-NC 4.0: NOT FOR COMMERCIAL USE.
-                 https://sketchfab.com/3d-models/dodge-charger-srt-police-c6d52512e32d42abb89466ced4d56c1d
-                 Take it out before the game earns money in any way (sales, donations for perks, adverts).
-                 https://creativecommons.org/licenses/by-nc/4.0/
-Gun models in assets/models/weapons
-
-glock17.glb   Our own model (tools/guns/glock.py), made from published measurements.
-mp5.glb       "MP5 Submachine Gun" by Rotuma, CC BY 4.0
-              https://sketchfab.com/3d-models/mp5-submachine-gun-a73b61932a0e4eecb5db5c63c158aa24
-m4a1.glb      "M4A1" by Firewarden, CC BY 4.0
-              https://sketchfab.com/3d-models/m4a1-40d8ef818c7549a896371cbb1f64fec6
-ak47.glb      AK mesh from AetherRadar/operation-steel-tide (MIT; the meshes under it CC0)
-              https://github.com/AetherRadar/operation-steel-tide
-
-The MP5, M4A1 and AK-47 were prepared (parts separated, maker markings removed) by the IRONLINE project,
-https://github.com/gokerabidine-gif/3d-fps, and changed again here: rescaled, re-centred, arms removed, pictures resized.
-CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-Barrels, handguards, stocks, grips, angled grip and muzzle brake: our own models (tools/guns/parts.py).
-All other guns: Quaternius and Poly Haven, CC0.
