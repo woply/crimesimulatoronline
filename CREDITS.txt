@@ -170,4 +170,5 @@ ak47.glb      AK mesh from AetherRadar/operation-steel-tide (MIT; the meshes und
 The MP5, M4A1 and AK-47 were prepared (parts separated, maker markings removed) by the IRONLINE project,
 https://github.com/gokerabidine-gif/3d-fps, and changed again here: rescaled, re-centred, arms removed, pictures resized.
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Barrels, handguards, stocks, grips, angled grip and muzzle brake: our own models (tools/guns/parts.py).
 All other guns: Quaternius and Poly Haven, CC0.

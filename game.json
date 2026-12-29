@@ -1,0 +1,15 @@
+{
+ "bases": {
+  "28": [
+   {
+    "file": "update-32-28.pck",
+    "size": 54247840,
+    "sha256": "955cb5941bc1473281b15463c395a6b1f4e6c997d19fd235d72b8aa0793b6f4d"
+   }
+  ]
+ },
+ "build": 32,
+ "engine": "4.7.2",
+ "version": 28,
+ "page": "https://github.com/woply/crimesimulatoronline/releases/latest"
+}
