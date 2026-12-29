@@ -1,0 +1,173 @@
+Art used in Crime Simulator: Online
+===================
+
+Textures, models and the sky picture come from Poly Haven (https://polyhaven.com), released
+under CC0 (public domain): free to use, change and sell, no credit required. Credit is kept here
+anyway, because the people who make them deserve it.
+
+Textures (assets/textures/): asphalt_02, brick_wall_005, brushed_concrete, concrete_pavement,
+  beige_wall_001, white_plaster_02, clay_roof_tiles, aerial_sand, grass_path_2, rock_boulder_dry,
+  bark_brown_01, corrugated_iron, metal_plate, concrete_wall_007, gravel_road   (1K, JPG)
+Models (assets/models/): fire_hydrant, street_lamp_01, Barrel_01, painted_wooden_bench,
+  modular_street_seating, wooden_crate_01, power_box_01, modular_chainlink_fence,
+  wooden_picnic_table, namaqualand_rocks_01, rock_07, cardboard_box_01, planter_box_01   (1K)
+Sky (assets/hdri/sky.hdr): "Kloofendal 43d Clear (Pure Sky)", 2K. The sun in the picture was
+  dimmed so the game's own sun light does the lighting.
+
+Each Poly Haven page lists its author. Search the name on polyhaven.com.
+
+People (assets/models/people/*.glb)
+  Body shape, skeleton and skin weights from the MakeHuman base mesh, released CC0 by the
+  MakeHuman project (github.com/makehumancommunity/makehuman). Posed, dressed, given hair and
+  shoes by tools/make_person.py.
+
+Weapons (assets/models/weapons/*.glb, and their pictures in assets/icons)
+  Pistol, revolver, shotgun, SMG and carbine: "Ultimate Gun Pack" by Quaternius
+  (quaternius.com), CC0. Copies from github.com/Touhid-HZ/shooter-asset-library.
+  Hunting rifle ("Bolt Action Rifle 7.62", Mateusz Sadek), knife ("Fish Knife", Mateusz Sadek) and
+  machete ("Machete", Ulan Cabanilla): Poly Haven, CC0. Copies from
+  github.com/zuujis-cc0/polyhaven-models-weapons.
+  Sized, recoloured and photographed by tools/make_weapons.py, which also made the ammunition pictures.
+
+Lettering (assets/fonts): Barlow and Barlow Condensed by Jeremy Tribby, SIL Open Font License 1.1
+  (assets/fonts/OFL.txt). Free to ship with the game; the licence file has to go with it.
+
+Cars (assets/models/vehicles)
+  Original models made for this game by tools/make_cars.py.
+
+Weapon parts (scopes, suppressor, foregrip, bipod) and the AK, sporting and long-range rifles:
+  Quaternius, Ultimate Gun Pack, CC0. Red dot, holographic sight, compensator and laser: made for this game.
+
+Lakeside map: rebuilt from the Jackson County / Lakeside Valley terrain (heights, layout and names).
+  The map's own credits: Schultz / Falcos / EL76, edited by TrueSullivan / Cobra & Puggy.
+  Trees, buildings, bridges and ground materials are this game's own; no Arma content is included.
+
+Lakeside's streets were computed with open source libraries: Shapely / GEOS (BSD / LGPL), NetworkX (BSD),
+SciPy and NumPy (BSD), mapbox_earcut (ISC), Pillow (HPND). They are used by tools/lakeside only.
+
+Clothes, shoes and the fedora (assets/models/clothes, assets/textures/clothes)
+  From MakeHuman's own wardrobe (makehumancommunity.org), made for the same body the people here use.
+  MakeHuman releases these assets under CC0 (its LICENSE.md, section C, "Clothes", and the "makehuman system
+  assets" pack page). The files were taken from an older package of the same assets (Ubuntu's makehuman-data
+  1.1.1), whose headers still carry the notice from before MakeHuman changed the asset licence in 2020.
+  Fitted, recoloured and split into tops and bottoms by tools/make_clothes.py.
+  Body armor, tactical vests, masks, caps, cowboy hats and the hood: made for this game by the same tool.
+
+Furniture (assets/models/furniture)
+  Furniture Kit 2.0 by Kenney (www.kenney.nl), CC0.
+  Furniture Bits 1.0 by Kay Lousberg / KayKit (www.kaylousberg.com), CC0.
+  Packed into one file and repainted by tools/make_furniture.py.
+
+Motion (data/motions.dat, packed by tools/make_motions.py)
+  Universal Animation Library 1 and 2 by Quaternius (quaternius.com) - CC0 1.0. The full editions, taken from a
+  public copy at github.com/tilakpatell/tilakverse-assets that carries Quaternius's own CC0 licence file.
+  Rifle idle, walk and run: Mesh2Motion (github.com/Mesh2Motion/mesh2motion-app) - CC0 1.0.
+  Reloading, recoil, bolt and pump work: made for this game.
+
+Aircraft
+  Planes and helicopters: made for this game (tools/make_aircraft.py).
+  Flight: the lift curve and the separate-surfaces approach in scripts/flight.gd are adapted from Godot
+  Aerodynamic Physics (github.com/addmix/godot_aerodynamic_physics), MIT License, Copyright (c) 2023 Addmix:
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+    to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above
+    copyright notice and this permission notice shall be included in all copies or substantial portions of the
+    Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+    LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+    SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+    OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+    DEALINGS IN THE SOFTWARE.
+
+SOUNDS (assets/audio, cut and mixed by tools/make_sounds.py)
+Gunshots and gun handling: The Free Firearm Sound Library by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney.
+  CC0 1.0 (public domain). Copy used: https://github.com/buddingmonkey/FreeFirearmsSFXLibrary
+Bullet strikes, dropped magazines: from "Impact Sounds" by Kenney (www.kenney.nl). CC0 1.0.
+Ricochets, bullets passing by: made for this game.
+
+CARS (assets/models/vehicles, made ready for the game by tools/import_cars.py)
+All under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): free to use,
+also commercially, as long as the makers are named. KEEP THIS LIST WITH THE GAME.
+By Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky):
+  Phoenix 455 '71 - Low poly model - https://sketchfab.com/3d-models/phoenix-455-71-low-poly-model-955edc733c6d44fabc0ad7c246a15896
+  Kiri '86 - Low poly model - https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a
+  Fairheaven LT '80 - Low poly model - https://sketchfab.com/3d-models/fairheaven-lt-80-low-poly-model-e2678da920cc4be68dbc193727919ffb
+  Illinois '90 - Low poly model - https://sketchfab.com/3d-models/illinois-90-low-poly-model-d604871eee5b4181bb298163b0b675b7
+  Negotiator '80 - Low poly model - https://sketchfab.com/3d-models/negotiator-80-low-poly-model-892b2684fb37442299bfad9222cf331c
+  Riverside '88 - Low poly model - https://sketchfab.com/3d-models/riverside-88-low-poly-model-8509a7f82665442592627940b7a1cfab
+  Roadster '00 - Low poly model - https://sketchfab.com/3d-models/roadster-00-low-poly-model-82fd2008ce304df688ec4dfcd42d41ce
+  Colby '80 - Low poly model - https://sketchfab.com/3d-models/colby-80-low-poly-model-bc2f89ad9ace4f45b074b13172c7168f
+  Duke '69 - Low Poly Model - https://sketchfab.com/3d-models/duke-69-low-poly-model-46fed79f600c4fc69e060991f9e3e4f9
+  Maureen '67 - Low Poly model - https://sketchfab.com/3d-models/maureen-67-low-poly-model-e9abc7cb4713498ab04edd9678c44998
+  Cheetah '84 - Low poly Model - https://sketchfab.com/3d-models/cheetah-84-low-poly-model-c967ab4abbc54ae4b7933fd81a86c99c
+  Rancher '50 Custom - Low Poly model - https://sketchfab.com/3d-models/rancher-50-custom-low-poly-model-7f75854aba96417f8279bd9f1b24e6b2
+  Exterminator '00 Interceptor - Low poly model - https://sketchfab.com/3d-models/exterminator-00-interceptor-low-poly-model-c7f7365a7ef64c839ba55e802ff37319
+  Canyon '75 Custom - Low poly model - https://sketchfab.com/3d-models/canyon-75-custom-low-poly-model-bd4c9883b9194ba1ac1c7f22300976b9
+  Shvan '92 - Low poly model - https://sketchfab.com/3d-models/09d718c9cf72401b8534d265a06a803f
+  LCT 3000 '95 - Low poly model - https://sketchfab.com/3d-models/663a0953c038434a918cb85725c88ffa
+  (copies used: github.com/Techbrology/wirecrash and github.com/pedrosoandre/carros)
+By Comrade1280 (https://sketchfab.com/comrade1280):
+  Generic passenger car pack - https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5 (the gen_ cars)
+Changes: turned, wheels and doors split off, badges and number plates taken off, paint made to take any colour,
+light bars, lettering, plates and sirens added for the game.
+
+THE NEW LOOK OF LAKESIDE
+Trees and bushes (assets/models/trees): grown with EZ-Tree by Daniel Greenheck (github.com/dgreenheck/ez-tree), MIT License,
+  Copyright (c) 2024 Daniel Greenheck (same terms as the MIT notice above); its leaf pictures too. Bark: bark_brown_02, bark_willow_02,
+  pine_bark and palm_tree_bark from Poly Haven, CC0. Palms, and the far pictures: made for this game (tools/make_trees).
+Walls, office fronts, lawn, asphalt, pavement: ambientCG (ambientcg.com), CC0: Grass004, Ground003, Asphalt010, PavingStones002, Bricks009,
+  Bricks019, Bricks023, Bricks025, PaintedPlaster017, Facade001, Facade006, Facade018A, Facade019A, Facade020A. Copies from github.com/zuujis-cc0.
+Forest floor, rock, shingles, trash can: Poly Haven, CC0: forest_leaves_03, rock_face_03, grey_roof_01, metal_trash_can.
+Sky: "Kloofendal 48d Partly Cloudy (Pure Sky)", Poly Haven, CC0. Clapboard: made for this game (tools/get_materials.py).
+Skins, eyes, brows, lashes and hairstyles: MakeHuman's asset packs, CC0 (see "Clothes" above for where the files came from).
+
+Room materials (CC0): laminate_floor_02, oak_veneer_01, rough_linen by polyhaven.com; Carpet012, Tiles040 by ambientCG.com.
+Real cars in assets/models/vehicles, for closed testing. All CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from Sketchfab.
+
+crownvic.glb    "Ford Crown Victoria 2005" by Velrifea
+challenger.glb  "Dodge Challenger SRT" by Lambo_SC04
+skyline.glb     "Nissan Skyline R34 GT-R" by Lexyc16
+rx7.glb         "Mazda RX-7 FD" by Lexyc16
+ae86.glb        "Toyota Corolla AE86 Trueno" by Lexyc16
+miata.glb       "Mazda MX-5 Miata NA" by Lexyc16
+nsx.glb         "Honda NSX 1990" by Lexyc16
+p930.glb        "Porsche 911 (930) Turbo 1975" by Lexyc16
+prius.glb       "Toyota Prius 2012" by Doz3
+hiace.glb       "Toyota HiAce 2013" by Alvin.Woodly
+m3_e30.glb      "BMW M3 E30" by Martin Trafas (TinoD2)
+gtr.glb         "Nissan GT-R R35" by Black Snow
+sprinter.glb    "Mercedes-Benz Sprinter 2005" by Res1n
+
+The first ten came prepared by the open project TheOpenSpace (https://github.com/shahidfoy/TheOpenSpace), the last three by
+DriftHeist (https://github.com/DoubleA-Digital/DriftHeist).
+Changed here (tools/cars): scaled, turned, wheels separated, second colour on the doors, some interiors replaced by our own,
+hidden parts removed, fewer triangles. The makes and models belong to their manufacturers, who have nothing to do with this
+game. Before a public release these cars have to be cleared or replaced.
+
+Dodges, prepared with the same tools (the wireframe layer of the first two removed):
+charger_2012.glb "Dodge Charger SRT8" by Emmanual Robinson, Jr., CC BY 4.0
+                 https://sketchfab.com/3d-models/dodge-charger-srt8-0a8648db053241ddadda957be376247c
+charger_ppv.glb  "Customized Dodge Charger" by Emmanual Robinson, Jr., CC BY 4.0
+                 https://sketchfab.com/3d-models/customized-dodge-charger-7b74e27e551b43e9ab3fcf3c74b4452b
+charger.glb      "Dodge Charger SRT Hellcat | High Quality" by takeover, CC BY 4.0
+                 https://sketchfab.com/3d-models/dodge-charger-srt-hellcat-high-quality-b222b6cb1d2c485293546b4157f48ecf
+durango.glb      "Dodge Durango SRT 392" by fvrenbld (@890244234), CC BY 4.0
+                 https://sketchfab.com/3d-models/dodge-durango-srt-392-ff66f958267b479ebe8fd0780277bcba
+charger_pd.glb   "DODGE CHARGER SRT (POLICE)" by temich, CC BY-NC 4.0: NOT FOR COMMERCIAL USE.
+                 https://sketchfab.com/3d-models/dodge-charger-srt-police-c6d52512e32d42abb89466ced4d56c1d
+                 Take it out before the game earns money in any way (sales, donations for perks, adverts).
+                 https://creativecommons.org/licenses/by-nc/4.0/
+Gun models in assets/models/weapons
+
+glock17.glb   Our own model (tools/guns/glock.py), made from published measurements.
+mp5.glb       "MP5 Submachine Gun" by Rotuma, CC BY 4.0
+              https://sketchfab.com/3d-models/mp5-submachine-gun-a73b61932a0e4eecb5db5c63c158aa24
+m4a1.glb      "M4A1" by Firewarden, CC BY 4.0
+              https://sketchfab.com/3d-models/m4a1-40d8ef818c7549a896371cbb1f64fec6
+ak47.glb      AK mesh from AetherRadar/operation-steel-tide (MIT; the meshes under it CC0)
+              https://github.com/AetherRadar/operation-steel-tide
+
+The MP5, M4A1 and AK-47 were prepared (parts separated, maker markings removed) by the IRONLINE project,
+https://github.com/gokerabidine-gif/3d-fps, and changed again here: rescaled, re-centred, arms removed, pictures resized.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+All other guns: Quaternius and Poly Haven, CC0.
