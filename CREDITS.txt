@@ -165,6 +165,10 @@ charger_pd.glb   "DODGE CHARGER SRT (POLICE)" by temich, CC BY-NC 4.0: NOT FOR C
                  https://sketchfab.com/3d-models/dodge-charger-srt-police-c6d52512e32d42abb89466ced4d56c1d
                  Take it out before the game earns money in any way (sales, donations for perks, adverts).
                  https://creativecommons.org/licenses/by-nc/4.0/
+
+Ford F-450 (front end and wheels of the ambulance; the box and its inside are our own work)
+  "Ford F450 Super Duty" by David_Holiday, https://sketchfab.com/3d-models/ford-f450-super-duty-5c41a307c6fb4502b5c082de662818b3
+  Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/). Changed: cut behind the front doors, simplified, repainted.
 Gun models in assets/models/weapons
 
 glock17.glb   Our own model (tools/guns/glock.py), made from published measurements.
