@@ -190,10 +190,20 @@
     "file": "update-60-28.pck",
     "size": 39167352,
     "sha256": "ef0964c5fb3c8c6379d76ccf34ffa2eb39181292eff1f0343fad2e9c29100aec"
+   },
+   {
+    "file": "update-61-28.pck",
+    "size": 71823488,
+    "sha256": "50640112c31991a5194313306f1dc7c7eaa0d9d0d653db215fcacedcc77aa78e"
+   },
+   {
+    "file": "update-62-28.pck",
+    "size": 8798196,
+    "sha256": "bfc363ecc35719420f72dfe22c2884f703c3d9322fce9fabe805cbebdf132961"
    }
   ]
  },
- "build": 60,
+ "build": 62,
  "engine": "4.7.2",
  "version": 32,
  "page": "https://github.com/woply/crimesimulatoronline/releases/latest"

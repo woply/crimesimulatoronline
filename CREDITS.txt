@@ -130,6 +130,12 @@ Skins, eyes, brows, lashes and hairstyles: MakeHuman's asset packs, CC0 (see "Cl
 Room materials (CC0): laminate_floor_02, oak_veneer_01, rough_linen by polyhaven.com; Carpet012, Tiles040 by ambientCG.com.
 Roads and sidewalks: ambientCG (ambientcg.com), CC0: Asphalt015, Asphalt021, Concrete017, evened out for this game. Copies from github.com/zuujis-cc0.
 Folds in shirts, hoodies and track pants (tools/make_folds.py), sky and clouds, utility poles, speed limit signs, the hospital: made for this game.
+Street things (assets/models/street): Poly Haven, CC0: trashbag, exterior_aircon_unit, utility_box_01, utility_box_02, concrete_road_barrier, covered_car,
+  wooden_crate_02, old_tyre, plastic_container, planter_box_02, planter_box_03, plastic_monobloc_chair_01, outdoor_table_chair_set_01, barrel_03, propane_tank,
+  plastic_crate_02, rollershutter_door, wooden_ladder_02, garden_gnome, fern_02, water_manhole_cover, tree_stump_01, shrub_02, modular_airduct_rectangular_01.
+  Dumpster, bins, pallet, fences, hedges, mailbox, paper box, shelter, roof unit and grill: made for this game (tools/make_street.py), in Poly Haven
+  surfaces, CC0: green_metal_rust, blue_metal_plate, weathered_planks, wood_planks_grey, painted_metal_shutter.
+Rotor sounds (assets/audio/rotor_*): made for this game (tools/make_rotor_sounds.py) from single blade beats of "Helicopter SFX" (OpenGameArt), CC0.
 Real cars in assets/models/vehicles, for closed testing. All CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from Sketchfab.
 
 crownvic.glb    "Ford Crown Victoria 2005" by Velrifea
