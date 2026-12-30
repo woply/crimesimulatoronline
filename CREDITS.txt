@@ -169,6 +169,9 @@ charger_pd.glb   "DODGE CHARGER SRT (POLICE)" by temich, CC BY-NC 4.0: NOT FOR C
 Ford F-450 (front end and wheels of the ambulance; the box and its inside are our own work)
   "Ford F450 Super Duty" by David_Holiday, https://sketchfab.com/3d-models/ford-f450-super-duty-5c41a307c6fb4502b5c082de662818b3
   Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/). Changed: cut behind the front doors, simplified, repainted.
+
+bearcat.glb      "Lenco BearCat G3" by Stan (@Stas_SayHallo), CC BY 4.0. Changed: doors cut free, new paint, an inside of our own.
+                 https://sketchfab.com/3d-models/lenco-bearcat-g3-fc9d85ead28d4756ae7bc2a44c63d731
 Gun models in assets/models/weapons
 
 glock17.glb   Our own model (tools/guns/glock.py), made from published measurements.
