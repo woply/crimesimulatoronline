@@ -105,10 +105,65 @@
     "file": "update-56-28.pck",
     "size": 6783364,
     "sha256": "7e6700f5763bb96619e9f7d29135b1dca5863fc01fdaf97c2acc1f113f0ff100"
+   },
+   {
+    "file": "update-57a-28.pck",
+    "size": 89492388,
+    "sha256": "ce0fe77b7f7ba04f7a32675dc4b171bea8da6861dd2f1e68b769a08eddcdc054"
+   },
+   {
+    "file": "update-57b-28.pck",
+    "size": 73533188,
+    "sha256": "c5e6b564f47dd099800e4d6129d63d72682bb24d618bea0bc29af0a3dc933ed2"
+   },
+   {
+    "file": "update-57c-28.pck",
+    "size": 88603780,
+    "sha256": "c24f68fa1ead5bc25a753b339f583efcf02a634b869ab11355eba4bfdc6929a3"
+   },
+   {
+    "file": "update-57d-28.pck",
+    "size": 79498552,
+    "sha256": "25bdc68e7d16c722fa9885899a5bddffffc2ddc48fcedaa130ca6427520d1406"
+   },
+   {
+    "file": "update-57e-28.pck",
+    "size": 89483316,
+    "sha256": "9525ec6877bc7d2e6b12e80ce80264f185c971dad619598d4c815a575b8661bb"
+   },
+   {
+    "file": "update-57f-28.pck",
+    "size": 88101480,
+    "sha256": "ce6f08541731447f0728c53babea555362eecb621615b5401c373d7f0c590d9a"
+   },
+   {
+    "file": "update-57g-28.pck",
+    "size": 89231812,
+    "sha256": "7bd3060e334988995c14df13b2dd2f56d03dfe60c7157ede66d301de8a659264"
+   },
+   {
+    "file": "update-57h-28.pck",
+    "size": 85291188,
+    "sha256": "9e4b47236482be933bcefb56f6251a5e2abbd619d9750823ca1c96431b74c3b3"
+   },
+   {
+    "file": "update-57i-28.pck",
+    "size": 89482256,
+    "sha256": "ec5b5c9b66130698ca105a65b52d13a9fe8b6bcdaf004b3fa37e59eddb0c4975"
+   },
+   {
+    "file": "update-57j-28.pck",
+    "size": 18877328,
+    "sha256": "5920cc0bbbdb7a9fb5d8c2af6f96d18b8880a5a274ce25bbad05aa05a1f92e55"
+   },
+   {
+    "file": "update-57-28.pck",
+    "size": 89882252,
+    "sha256": "dfcd8d847c8a8878f8431f7cc3dea7a1e6113703870ec8696d8720ec846b1dda"
    }
   ]
  },
- "build": 56,
+ "build": 57,
  "engine": "4.7.2",
  "version": 32,
  "page": "https://github.com/woply/crimesimulatoronline/releases/latest"
